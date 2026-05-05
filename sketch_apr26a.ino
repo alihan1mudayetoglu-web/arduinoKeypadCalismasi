@@ -58,6 +58,7 @@ void loop() {
         lcd.print("Sistem Kilitlendi!");
         kilitlendi = true;
       }
+      
     }
     girilenSifre = "";
     delay(2000);
